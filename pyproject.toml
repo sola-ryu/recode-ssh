@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recode-ssh"
+version = "0.1.0"
+description = "Quality-tested remote video recompression using this Mac's encoders"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+recode-ssh = "recode_ssh:main"
+
+[tool.setuptools]
+py-modules = ["recode_ssh", "recode_remote"]
